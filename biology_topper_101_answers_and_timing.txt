@@ -1,0 +1,31 @@
+ANSWER KEY & TIME ALLOCATION GUIDE: HOW DO ORGANISMS REPRODUCE & HEREDITY
+Format: question_number => option(time_in_seconds)
+==================================================================================
+
+ANSWER KEY WITH TIME ALLOCATION (IN SECONDS):
+----------------------------------------------------------------------------------
+1 => c(180)   2 => c(180)   3 => d(180)   4 => b(180)   5 => c(180)   6 => c(120)   7 => a(180)   8 => d(180)   9 => c(120)   10 => c(180)
+11 => d(180)   12 => a(180)   13 => d(180)   14 => a(180)   15 => c(120)   16 => a(120)   17 => c(120)   18 => b(120)   19 => b(120)   20 => d(120)
+21 => b(120)   22 => a(120)   23 => d(120)   24 => a(120)   25 => a(120)   26 => b(120)   27 => b(120)   28 => d(120)   29 => b(120)   30 => d(120)
+31 => a(120)   32 => b(240)   33 => c(180)   34 => d(240)   35 => b(180)   36 => a(180)   37 => c(180)   38 => b(180)   39 => a(120)   40 => a(180)
+41 => a(180)   42 => d(240)   43 => d(180)   44 => a(240)   45 => b(180)   46 => a(180)   47 => c(180)   48 => a(240)   49 => d(120)   50 => a(180)
+51 => a(120)   52 => a(120)   53 => c(120)   54 => d(180)   55 => a(240)   56 => d(180)   57 => a(240)   58 => c(120)   59 => c(120)   60 => d(120)
+61 => a(180)   62 => b(120)   63 => c(240)   64 => a(180)   65 => d(180)   66 => c(180)   67 => b(120)   68 => d(120)   69 => c(180)   70 => d(180)
+71 => a(180)   72 => c(180)   73 => d(180)   74 => b(180)   75 => b(180)   76 => a(120)   77 => d(120)   78 => c(180)   79 => b(120)   80 => a(120)
+81 => b(180)   82 => c(120)   83 => a(180)   84 => d(180)   85 => a(180)   86 => a(120)   87 => d(180)   88 => a(180)   89 => b(180)   90 => c(240)
+91 => a(240)   92 => a(240)   93 => c(240)   94 => c(240)   95 => b(240)   96 => a(180)   97 => d(180)   98 => b(240)   99 => b(240)   100 => c(240)
+101 => b(360)
+
+==================================================================================
+Total Recommended Time for All 101 Questions: 17220 seconds (287.0 minutes)
+
+CATEGORY & SKILL SUMMARY:
+  - Category 1(easy): 36 questions (120s each)
+  - Category 2(medium): 47 questions (180s each)
+  - Category 3(hard): 17 questions (240s each)
+  - Category 4(not possible): 1 questions (360s each)
+
+TOPPER EXAM STRATEGY:
+  1. Watch for ratio traps: Monohybrid F2 phenotype is 3:1, whereas genotype (TT:Tt:tt) is 1:2:1; dihybrid F2 phenotype is 9:3:3:1.
+  2. Watch for sex-determination traps: Human males have XY (heterogametic) and females have XX (homogametic), so the father's sperm determines sex.
+  3. Watch for out-of-portion traps (Q101): Birds use ZW/ZZ, reptiles often use temperature-dependent sex determination (TSD), and facultative parthenogenesis occurs without male fertilisation.
